@@ -1,0 +1,211 @@
+cX
+X
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Your Name] | [Your Title]</title>
+<meta name="description" content="[Your Name] - [Your Title] portfolio">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b1a30;
+    --ice:#f1f6fe;
+    --blue:#0b4f8a;
+    --steel:#43679c;
+    --ink:#0f1c2e;
+    --white:#ffffff;
+    --line:#d3e0f1;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:"Space Grotesk",system-ui,sans-serif;background:var(--ice);color:var(--ink);line-height:1.65;font-size:1.05rem}
+  a{color:var(--blue)}
+  :focus-visible{outline:3px solid var(--steel);outline-offset:3px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:10;background:var(--navy);padding:1.9rem 1rem;display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 3.2rem}
+  nav a{color:var(--white);text-decoration:none;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem}
+  nav a:hover{color:#9cc2ee}
+
+  section{padding:5.5rem 1.5rem}
+  .wrap{max-width:1100px;margin:0 auto}
+  h1,h2,h3{font-family:"Bricolage Grotesque","Space Grotesk",sans-serif;line-height:1.05;letter-spacing:-.03em;color:var(--blue)}
+  h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:1.5rem}
+  h3{font-size:1.35rem;letter-spacing:-.01em;margin-bottom:.5rem}
+
+  /* Hero */
+  #home{min-height:calc(100vh - 90px);display:flex;align-items:center}
+  .hero{display:grid;grid-template-columns:1fr 1.15fr;gap:4rem;align-items:center}
+  .portrait{width:min(100%,430px);aspect-ratio:1;border-radius:50%;border:34px solid var(--steel);overflow:hidden;background:var(--blue);display:grid;place-items:center;justify-self:center}
+  .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+  .portrait span{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:6rem;color:var(--ice)}
+  .hero h1{font-size:clamp(3.4rem,8vw,6.6rem);font-weight:800;margin-bottom:1.6rem}
+  .role{letter-spacing:.2em;text-transform:uppercase;font-weight:500;margin-bottom:2.2rem}
+  .tagline{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:500;margin-bottom:1.6rem;line-height:1.25}
+  .skills-line{display:flex;flex-wrap:wrap;gap:.4rem 1rem;letter-spacing:.12em;text-transform:uppercase;font-size:.95rem;margin-bottom:2.4rem}
+  .skills-line li{list-style:none}
+  .skills-line li+li::before{content:"|";color:var(--steel);margin-right:1rem}
+  .btn{display:inline-flex;align-items:center;gap:2rem;background:var(--blue);color:var(--white);text-decoration:none;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.85rem;padding:1.35rem 2rem}
+  .btn:hover{background:var(--navy)}
+
+  /* Alternating bands */
+  .band{background:var(--white)}
+  .dark{background:var(--navy);color:var(--ice)}
+  .dark h2,.dark h3{color:var(--white)}
+  .dark a{color:#9cc2ee}
+
+  .about-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:4rem}
+  .about-grid p+p{margin-top:1.1rem}
+  .about-grid .intro{font-size:1.25rem;font-weight:500}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2.2rem}
+  .cards article{border-top:4px solid var(--steel);padding-top:1.2rem}
+
+  .edu{border-left:4px solid var(--steel);padding-left:1.4rem;margin-top:1rem}
+  .edu small{display:block;color:var(--steel);font-weight:700}
+
+  .projects{display:grid;gap:3.5rem}
+  .project{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+  .project:nth-child(even) .shot{order:2}
+  .shot{aspect-ratio:16/10;background:var(--steel);display:grid;place-items:center;color:var(--ice);font-weight:700;letter-spacing:.1em;overflow:hidden}
+  .shot img{width:100%;height:100%;object-fit:cover}
+  .project p{margin-bottom:1rem}
+
+  .certs{list-style:none;display:grid;gap:1rem}
+  .certs li{background:var(--ice);border-left:4px solid var(--blue);padding:1rem 1.3rem}
+
+  .tools{display:flex;flex-wrap:wrap;gap:.9rem;list-style:none}
+  .tools li{border:2px solid var(--steel);padding:.7rem 1.3rem;font-weight:700}
+
+  .contact-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem}
+  .contact-grid dl dt{font-weight:700;margin-top:1.3rem;color:#9cc2ee}
+  .contact-grid dd{font-size:1.15rem}
+  .dark .btn{background:var(--steel);margin-top:1.8rem}
+  .dark .btn:hover{background:var(--blue)}
+  footer{background:#07111f;color:#9cb2cf;text-align:center;padding:1.6rem 1rem;font-size:.9rem}
+
+  @media (max-width:820px){
+    nav{gap:.5rem 1.4rem;padding:1.1rem 1rem}
+    nav a{font-size:.75rem}
+    section{padding:3.5rem 1.2rem}
+    .hero,.about-grid,.project,.contact-grid{grid-template-columns:1fr;gap:2rem}
+    .portrait{border-width:20px;width:min(80%,340px)}
+    .project:nth-child(even) .shot{order:0}
+    #home{min-height:auto}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#what-i-do">Skills</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="wrap hero">
+    <div class="portrait">
+      <!-- Put your photo in this folder as photo.jpg. If it is missing, your initials show instead. -->
+      <img src="photo.jpg" alt="Portrait of [Your Name]" onerror="this.remove()">
+      <span aria-hidden="true">YN</span>
+    </div>
+    <div>
+      <h1>[Your Full Name]</h1>
+      <p class="role">[Your Title, e.g. Computer Science Student]</p>
+      <p class="tagline">[Your one-line tagline.]</p>
+      <ul class="skills-line"><li>[Skill 1]</li><li>[Skill 2]</li><li>[Skill 3]</li><li>[Skill 4]</li></ul>
+      <a class="btn" href="#about">Explore my work <span aria-hidden="true">&#8595;</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="band">
+  <div class="wrap about-grid">
+    <h2>Hi, I'm [First Name]</h2>
+    <div>
+      <p class="intro">[One sentence about what drives you.]</p>
+      <p>[Short paragraph about how you got into your field and what you study.]</p>
+      <p>[Short paragraph about what you are learning now and what you want to do next.]</p>
+      <div class="edu">
+        <h3>Education</h3>
+        <small>[Years, e.g. 2023 - 2027]</small>
+        [Degree], [University name]
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="what-i-do">
+  <div class="wrap">
+    <h2>What I do</h2>
+    <div class="cards">
+      <article><h3>[Skill area 1]</h3><p>[One or two lines about it.]</p></article>
+      <article><h3>[Skill area 2]</h3><p>[One or two lines about it.]</p></article>
+      <article><h3>[Skill area 3]</h3><p>[One or two lines about it.]</p></article>
+      <article><h3>[Skill area 4]</h3><p>[One or two lines about it.]</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="band">
+  <div class="wrap">
+    <h2>Portfolio</h2>
+    <div class="projects">
+      <div class="project">
+        <div class="shot"><!-- <img src="project1.png" alt="[Project 1]"> -->Project 1 image</div>
+        <div><h3>[Project 1 title]</h3><p>[Two lines on what it is and what you built.]</p><a href="#">View project</a></div>
+      </div>
+      <div class="project">
+        <div class="shot">Project 2 image</div>
+        <div><h3>[Project 2 title]</h3><p>[Two lines on what it is and what you built.]</p><a href="#">View project</a></div>
+      </div>
+      <div class="project">
+        <div class="shot">Project 3 image</div>
+        <div><h3>[Project 3 title]</h3><p>[Two lines on what it is and what you built.]</p><a href="#">View project</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTS + TOOLS -->
+<section id="certifications">
+  <div class="wrap">
+    <h2>Certifications &amp; achievements</h2>
+    <ul class="certs">
+      <li>[Certification or achievement 1 | Issuer | Year]</li>
+      <li>[Certification or achievement 2 | Issuer | Year]</li>
+    </ul>
+    <h2 style="margin-top:4rem">Tools I use</h2>
+    <ul class="tools"><li>[Tool 1]</li><li>[Tool 2]</li><li>[Tool 3]</li><li>[Tool 4]</li><li>[Tool 5]</li></ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="dark">
+  <div class="wrap contact-grid">
+    <div>
+      <h2>Let's make something useful.</h2>
+      <p>[One line inviting people to reach out.]</p>
+      <a class="btn" href="mailto:your.email@example.com">Send me an email</a>
+    </div>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:your.email@example.com">your.email@example.com</a></dd>
+      <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/your-handle">linkedin.com/in/your-handle</a></dd>
+      <dt>GitHub</dt><dd><a href="https://github.com/your-username">github.com/your-username</a></dd>
+      <dt>Phone</dt><dd><a href="tel:+920000000000">+92 000 0000000</a></dd>
+      <dt>Based in</dt><dd>Karachi, Pakistan</dd>
+    </dl>
+  </div>
+</section>
+
+<footer>&copy; 2026 [Your Full Name]. Built for the Operating Systems Lab.</footer>
+</body>
+</html>
